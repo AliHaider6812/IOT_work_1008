@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "Week9.1 WiFi scan",
+			"path": "../Week9.1 WiFi scan"
+		},
+		{
+			"name": "Week9.2 WiFi connection",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
