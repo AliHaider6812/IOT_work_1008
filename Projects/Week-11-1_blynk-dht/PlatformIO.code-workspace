@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "Week10_DHT_WebServer",
+			"path": "../Week10_DHT_WebServer"
+		},
+		{
+			"name": "Week-11-1_blynk-dht",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
