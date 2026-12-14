@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "Week12-1_mqtt-pub-MQTT publisher",
+			"path": "../Week12-1_mqtt-pub-MQTT publisher"
+		},
+		{
+			"name": "Week12-2_mqtt-sub-MQTT Subscriber",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
